@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "thresholds": [50, 150, 300, 500, 800, 1200, 1700, 2300, 3000, 4000],
+  "categories": [
+    {
+      "sphere": "PHY",
+      "name": "Physique",
+      "nativeArchetype": "athlete",
+      "bonusScope": "vig_nut",
+      "xpBonusPercent": 5,
+      "bonusDescription": "+5 % XP sur les quêtes VIG et NUT"
+    },
+    {
+      "sphere": "INT",
+      "name": "Intellect",
+      "nativeArchetype": "student",
+      "bonusScope": "sav",
+      "xpBonusPercent": 10,
+      "bonusDescription": "+10 % XP sur les quêtes SAV"
+    },
+    {
+      "sphere": "DIS",
+      "name": "Discipline",
+      "nativeArchetype": "entrepreneur",
+      "bonusScope": "str_and_daily_consistency",
+      "xpBonusPercent": 5,
+      "bonusDescription": "+5 % XP sur les quêtes STR et les quêtes quotidiennes avec bonus de constance"
+    },
+    {
+      "sphere": "SOC",
+      "name": "Social",
+      "nativeArchetype": "federator",
+      "bonusScope": "social_collaborative",
+      "xpBonusPercent": 5,
+      "bonusDescription": "+5 % XP sur les quêtes sociales et collaboratives"
+    },
+    {
+      "sphere": "MEN",
+      "name": "Mental",
+      "nativeArchetype": "sage",
+      "bonusScope": "ser_rec",
+      "xpBonusPercent": 5,
+      "bonusDescription": "+5 % XP sur les quêtes SER et REC"
+    }
+  ],
+  "badges": [
+    { "id": "PHY-01", "sphere": "PHY", "tier": 1, "name": "Éveil Corporel", "description": "Accumuler 50 points d'affinité Physique (PHY).", "requiredPoints": 50, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-02", "sphere": "PHY", "tier": 2, "name": "Souffle Actif", "description": "Accumuler 150 points d'affinité Physique (PHY).", "requiredPoints": 150, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-03", "sphere": "PHY", "tier": 3, "name": "Élan Vital", "description": "Accumuler 300 points d'affinité Physique (PHY).", "requiredPoints": 300, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-04", "sphere": "PHY", "tier": 4, "name": "Corps Résilient", "description": "Accumuler 500 points d'affinité Physique (PHY).", "requiredPoints": 500, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-05", "sphere": "PHY", "tier": 5, "name": "Endurance Solide", "description": "Accumuler 800 points d'affinité Physique (PHY).", "requiredPoints": 800, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-06", "sphere": "PHY", "tier": 6, "name": "Puissance Maîtrisée", "description": "Accumuler 1 200 points d'affinité Physique (PHY).", "requiredPoints": 1200, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-07", "sphere": "PHY", "tier": 7, "name": "Athlète Accompli", "description": "Accumuler 1 700 points d'affinité Physique (PHY).", "requiredPoints": 1700, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-08", "sphere": "PHY", "tier": 8, "name": "Force de Fer", "description": "Accumuler 2 300 points d'affinité Physique (PHY).", "requiredPoints": 2300, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-09", "sphere": "PHY", "tier": 9, "name": "Titan de Vitalité", "description": "Accumuler 3 000 points d'affinité Physique (PHY).", "requiredPoints": 3000, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+    { "id": "PHY-10", "sphere": "PHY", "tier": 10, "name": "Parangon Physique", "description": "Accumuler 4 000 points d'affinité Physique (PHY).", "requiredPoints": 4000, "bonusScope": "vig_nut", "xpBonusPercent": 5 },
+
+    { "id": "INT-01", "sphere": "INT", "tier": 1, "name": "Étincelle Curieuse", "description": "Accumuler 50 points d'affinité Intellect (INT).", "requiredPoints": 50, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-02", "sphere": "INT", "tier": 2, "name": "Esprit Vif", "description": "Accumuler 150 points d'affinité Intellect (INT).", "requiredPoints": 150, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-03", "sphere": "INT", "tier": 3, "name": "Apprenti Chercheur", "description": "Accumuler 300 points d'affinité Intellect (INT).", "requiredPoints": 300, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-04", "sphere": "INT", "tier": 4, "name": "Analyste Assidu", "description": "Accumuler 500 points d'affinité Intellect (INT).", "requiredPoints": 500, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-05", "sphere": "INT", "tier": 5, "name": "Savoir Structuré", "description": "Accumuler 800 points d'affinité Intellect (INT).", "requiredPoints": 800, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-06", "sphere": "INT", "tier": 6, "name": "Érudit Confirmé", "description": "Accumuler 1 200 points d'affinité Intellect (INT).", "requiredPoints": 1200, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-07", "sphere": "INT", "tier": 7, "name": "Penseur Stratège", "description": "Accumuler 1 700 points d'affinité Intellect (INT).", "requiredPoints": 1700, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-08", "sphere": "INT", "tier": 8, "name": "Maître de Connaissance", "description": "Accumuler 2 300 points d'affinité Intellect (INT).", "requiredPoints": 2300, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-09", "sphere": "INT", "tier": 9, "name": "Polymathe", "description": "Accumuler 3 000 points d'affinité Intellect (INT).", "requiredPoints": 3000, "bonusScope": "sav", "xpBonusPercent": 10 },
+    { "id": "INT-10", "sphere": "INT", "tier": 10, "name": "Sommité Intellectuelle", "description": "Accumuler 4 000 points d'affinité Intellect (INT).", "requiredPoints": 4000, "bonusScope": "sav", "xpBonusPercent": 10 },
+
+    { "id": "DIS-01", "sphere": "DIS", "tier": 1, "name": "Premier Engagement", "description": "Accumuler 50 points d'affinité Discipline (DIS).", "requiredPoints": 50, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-02", "sphere": "DIS", "tier": 2, "name": "Cadence Posée", "description": "Accumuler 150 points d'affinité Discipline (DIS).", "requiredPoints": 150, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-03", "sphere": "DIS", "tier": 3, "name": "Rigueur Naissante", "description": "Accumuler 300 points d'affinité Discipline (DIS).", "requiredPoints": 300, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-04", "sphere": "DIS", "tier": 4, "name": "Exécution Fiable", "description": "Accumuler 500 points d'affinité Discipline (DIS).", "requiredPoints": 500, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-05", "sphere": "DIS", "tier": 5, "name": "Bâtisseur Constant", "description": "Accumuler 800 points d'affinité Discipline (DIS).", "requiredPoints": 800, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-06", "sphere": "DIS", "tier": 6, "name": "Architecte du Temps", "description": "Accumuler 1 200 points d'affinité Discipline (DIS).", "requiredPoints": 1200, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-07", "sphere": "DIS", "tier": 7, "name": "Stratège Opérationnel", "description": "Accumuler 1 700 points d'affinité Discipline (DIS).", "requiredPoints": 1700, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-08", "sphere": "DIS", "tier": 8, "name": "Volonté d'Acier", "description": "Accumuler 2 300 points d'affinité Discipline (DIS).", "requiredPoints": 2300, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-09", "sphere": "DIS", "tier": 9, "name": "Capitaine d'Industrie", "description": "Accumuler 3 000 points d'affinité Discipline (DIS).", "requiredPoints": 3000, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+    { "id": "DIS-10", "sphere": "DIS", "tier": 10, "name": "Maître de la Discipline", "description": "Accumuler 4 000 points d'affinité Discipline (DIS).", "requiredPoints": 4000, "bonusScope": "str_and_daily_consistency", "xpBonusPercent": 5 },
+
+    { "id": "SOC-01", "sphere": "SOC", "tier": 1, "name": "Premier Lien", "description": "Accumuler 50 points d'affinité Social (SOC).", "requiredPoints": 50, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-02", "sphere": "SOC", "tier": 2, "name": "Écoute Bienveillante", "description": "Accumuler 150 points d'affinité Social (SOC).", "requiredPoints": 150, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-03", "sphere": "SOC", "tier": 3, "name": "Allié de Confiance", "description": "Accumuler 300 points d'affinité Social (SOC).", "requiredPoints": 300, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-04", "sphere": "SOC", "tier": 4, "name": "Voix Claire", "description": "Accumuler 500 points d'affinité Social (SOC).", "requiredPoints": 500, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-05", "sphere": "SOC", "tier": 5, "name": "Catalyseur d'Équipe", "description": "Accumuler 800 points d'affinité Social (SOC).", "requiredPoints": 800, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-06", "sphere": "SOC", "tier": 6, "name": "Médiateur Inspirant", "description": "Accumuler 1 200 points d'affinité Social (SOC).", "requiredPoints": 1200, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-07", "sphere": "SOC", "tier": 7, "name": "Leader Fédérateur", "description": "Accumuler 1 700 points d'affinité Social (SOC).", "requiredPoints": 1700, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-08", "sphere": "SOC", "tier": 8, "name": "Ambassadeur du Collectif", "description": "Accumuler 2 300 points d'affinité Social (SOC).", "requiredPoints": 2300, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-09", "sphere": "SOC", "tier": 9, "name": "Rassemblement Majeur", "description": "Accumuler 3 000 points d'affinité Social (SOC).", "requiredPoints": 3000, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+    { "id": "SOC-10", "sphere": "SOC", "tier": 10, "name": "Phare du Collectif", "description": "Accumuler 4 000 points d'affinité Social (SOC).", "requiredPoints": 4000, "bonusScope": "social_collaborative", "xpBonusPercent": 5 },
+
+    { "id": "MEN-01", "sphere": "MEN", "tier": 1, "name": "Souffle Calme", "description": "Accumuler 50 points d'affinité Mental (MEN).", "requiredPoints": 50, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-02", "sphere": "MEN", "tier": 2, "name": "Clarté Intérieure", "description": "Accumuler 150 points d'affinité Mental (MEN).", "requiredPoints": 150, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-03", "sphere": "MEN", "tier": 3, "name": "Présence Ancrée", "description": "Accumuler 300 points d'affinité Mental (MEN).", "requiredPoints": 300, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-04", "sphere": "MEN", "tier": 4, "name": "Équilibre Serein", "description": "Accumuler 500 points d'affinité Mental (MEN).", "requiredPoints": 500, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-05", "sphere": "MEN", "tier": 5, "name": "Maîtrise Émotionnelle", "description": "Accumuler 800 points d'affinité Mental (MEN).", "requiredPoints": 800, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-06", "sphere": "MEN", "tier": 6, "name": "Esprit Imperturbable", "description": "Accumuler 1 200 points d'affinité Mental (MEN).", "requiredPoints": 1200, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-07", "sphere": "MEN", "tier": 7, "name": "Sagesse Appliquée", "description": "Accumuler 1 700 points d'affinité Mental (MEN).", "requiredPoints": 1700, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-08", "sphere": "MEN", "tier": 8, "name": "Sanctuaire Mental", "description": "Accumuler 2 300 points d'affinité Mental (MEN).", "requiredPoints": 2300, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-09", "sphere": "MEN", "tier": 9, "name": "Éveil Profond", "description": "Accumuler 3 000 points d'affinité Mental (MEN).", "requiredPoints": 3000, "bonusScope": "ser_rec", "xpBonusPercent": 5 },
+    { "id": "MEN-10", "sphere": "MEN", "tier": 10, "name": "Sérénité Absolue", "description": "Accumuler 4 000 points d'affinité Mental (MEN).", "requiredPoints": 4000, "bonusScope": "ser_rec", "xpBonusPercent": 5 }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "attributes": [
+    { "id": "VIG", "name": "Vigueur" },
+    { "id": "NUT", "name": "Nutrition" },
+    { "id": "REC", "name": "Récupération" },
+    { "id": "SAV", "name": "Savoir" },
+    { "id": "STR", "name": "Structure" },
+    { "id": "SER", "name": "Sérénité" }
+  ],
+  "xpScale": [
+    { "id": "easy", "label": "Facile", "xp": 10 },
+    { "id": "medium", "label": "Moyenne", "xp": 20 },
+    { "id": "hard", "label": "Difficile", "xp": 40 },
+    { "id": "epic", "label": "Épique", "xp": 80 },
+    { "id": "monthly_challenge", "label": "Défi Mensuel", "xp": 120 }
+  ],
+  "antiAbuse": {
+    "dailyXpCap": 150,
+    "maxValidationsPerDay": 12,
+    "minSecondsBetweenValidations": 60,
+    "minSecondsFromActivationToValidation": 600,
+    "maxActiveQuests": 12,
+    "maxActiveCustomQuests": 6,
+    "catchUp": {
+      "maxDaysBack": 1,
+      "xpPercent": 100,
+      "chargedToOriginalDayCap": true
+    }
+  },
+  "ovr": {
+    "min": 0,
+    "max": 99,
+    "tiers": [
+      { "id": "rookie", "label": "Rookie", "minOvr": 0 },
+      { "id": "prospect", "label": "Prospect", "minOvr": 50 },
+      { "id": "pro", "label": "Pro", "minOvr": 60 },
+      { "id": "all_star", "label": "All-Star", "minOvr": 70 },
+      { "id": "superstar", "label": "Superstar", "minOvr": 80 },
+      { "id": "legend", "label": "Legend", "minOvr": 90 }
+    ]
+  }
+}

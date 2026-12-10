@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "affinityCircle": ["PHY", "INT", "DIS", "SOC", "MEN"],
+  "affinityCoefficients": {
+    "native": 1.0,
+    "adjacent": 0.6,
+    "distant": 0.4
+  },
+  "attributeSphereMapping": {
+    "VIG": { "type": "fixed", "spheres": { "PHY": 1.0 } },
+    "NUT": { "type": "fixed", "spheres": { "PHY": 1.0 } },
+    "SAV": { "type": "fixed", "spheres": { "INT": 1.0 } },
+    "STR": { "type": "fixed", "spheres": { "DIS": 1.0 } },
+    "REC": { "type": "split", "spheres": { "PHY": 0.5, "MEN": 0.5 } },
+    "SER": {
+      "type": "by_focus",
+      "focusSpheres": {
+        "relational": { "SOC": 1.0 },
+        "inner_balance": { "MEN": 1.0 }
+      }
+    }
+  },
+  "archetypes": [
+    {
+      "id": "athlete",
+      "name": "Athlète",
+      "orientation": "Condition physique, santé et performance",
+      "nativeSphere": "PHY",
+      "badgeAffinity": { "PHY": 1.0, "INT": 0.6, "DIS": 0.4, "SOC": 0.4, "MEN": 0.6 },
+      "weights": { "VIG": 0.30, "NUT": 0.20, "REC": 0.20, "SAV": 0.10, "STR": 0.10, "SER": 0.10 },
+      "quests": [
+        { "id": "athlete.vig.daily", "attribute": "VIG", "cadence": "daily", "difficulty": "medium", "title": "Faire 20 minutes d'activité physique" },
+        { "id": "athlete.vig.weekly", "attribute": "VIG", "cadence": "weekly", "difficulty": "hard", "title": "Réaliser 3 séances de sport variées dans la semaine" },
+        { "id": "athlete.vig.monthly", "attribute": "VIG", "cadence": "monthly", "difficulty": "epic", "title": "Essayer une nouvelle discipline sportive" },
+        { "id": "athlete.nut.daily", "attribute": "NUT", "cadence": "daily", "difficulty": "easy", "title": "Boire un grand verre d'eau à chaque repas" },
+        { "id": "athlete.nut.weekly", "attribute": "NUT", "cadence": "weekly", "difficulty": "hard", "title": "Préparer un repas maison riche en légumes" },
+        { "id": "athlete.nut.monthly", "attribute": "NUT", "cadence": "monthly", "difficulty": "epic", "title": "Cuisiner 4 nouvelles recettes avec des produits de saison" },
+        { "id": "athlete.rec.daily", "attribute": "REC", "cadence": "daily", "difficulty": "easy", "title": "Faire 10 minutes d'étirements après l'effort" },
+        { "id": "athlete.rec.weekly", "attribute": "REC", "cadence": "weekly", "difficulty": "hard", "title": "S'accorder une journée de récupération active" },
+        { "id": "athlete.rec.monthly", "attribute": "REC", "cadence": "monthly", "difficulty": "epic", "title": "Garder un horaire de coucher régulier 20 nuits dans le mois" },
+        { "id": "athlete.sav.daily", "attribute": "SAV", "cadence": "daily", "difficulty": "easy", "title": "Lire 10 minutes sur l'entraînement ou la santé" },
+        { "id": "athlete.sav.weekly", "attribute": "SAV", "cadence": "weekly", "difficulty": "hard", "title": "Étudier l'analyse technique d'un geste de son sport" },
+        { "id": "athlete.sav.monthly", "attribute": "SAV", "cadence": "monthly", "difficulty": "epic", "title": "Apprendre et maîtriser un nouveau geste technique" },
+        { "id": "athlete.str.daily", "attribute": "STR", "cadence": "daily", "difficulty": "easy", "title": "Préparer son sac de sport la veille" },
+        { "id": "athlete.str.weekly", "attribute": "STR", "cadence": "weekly", "difficulty": "hard", "title": "Planifier ses séances de la semaine" },
+        { "id": "athlete.str.monthly", "attribute": "STR", "cadence": "monthly", "difficulty": "epic", "title": "Faire le bilan mensuel de ses entraînements" },
+        { "id": "athlete.ser.daily", "attribute": "SER", "cadence": "daily", "difficulty": "easy", "serFocus": "inner_balance", "title": "Prendre 5 respirations profondes avant l'effort" },
+        { "id": "athlete.ser.weekly", "attribute": "SER", "cadence": "weekly", "difficulty": "hard", "serFocus": "inner_balance", "title": "Faire une sortie nature sans montre ni objectif" },
+        { "id": "athlete.ser.monthly", "attribute": "SER", "cadence": "monthly", "difficulty": "epic", "serFocus": "inner_balance", "title": "Pratiquer 4 séances de visualisation positive" }
+      ]
+    },
+    {
+      "id": "student",
+      "name": "Étudiant",
+      "orientation": "Apprentissage, connaissances et développement intellectuel",
+      "nativeSphere": "INT",
+      "badgeAffinity": { "PHY": 0.6, "INT": 1.0, "DIS": 0.6, "SOC": 0.4, "MEN": 0.4 },
+      "weights": { "VIG": 0.10, "NUT": 0.10, "REC": 0.10, "SAV": 0.35, "STR": 0.25, "SER": 0.10 },
+      "quests": [
+        { "id": "student.vig.daily", "attribute": "VIG", "cadence": "daily", "difficulty": "easy", "title": "Marcher 15 minutes pendant une pause d'étude" },
+        { "id": "student.vig.weekly", "attribute": "VIG", "cadence": "weekly", "difficulty": "hard", "title": "Faire 2 séances d'activité physique douce" },
+        { "id": "student.vig.monthly", "attribute": "VIG", "cadence": "monthly", "difficulty": "epic", "title": "Faire une randonnée ou une longue balade" },
+        { "id": "student.nut.daily", "attribute": "NUT", "cadence": "daily", "difficulty": "easy", "title": "Garder une gourde d'eau sur son bureau" },
+        { "id": "student.nut.weekly", "attribute": "NUT", "cadence": "weekly", "difficulty": "hard", "title": "Préparer 3 déjeuners maison pour ses journées d'étude" },
+        { "id": "student.nut.monthly", "attribute": "NUT", "cadence": "monthly", "difficulty": "epic", "title": "Découvrir 2 recettes d'une cuisine du monde" },
+        { "id": "student.rec.daily", "attribute": "REC", "cadence": "daily", "difficulty": "easy", "title": "Faire une vraie pause sans écran de 10 minutes" },
+        { "id": "student.rec.weekly", "attribute": "REC", "cadence": "weekly", "difficulty": "hard", "title": "Passer une soirée entière sans écran" },
+        { "id": "student.rec.monthly", "attribute": "REC", "cadence": "monthly", "difficulty": "epic", "title": "Dormir au moins 7 heures 20 nuits dans le mois" },
+        { "id": "student.sav.daily", "attribute": "SAV", "cadence": "daily", "difficulty": "medium", "title": "Lire 20 pages d'un livre ou d'un cours" },
+        { "id": "student.sav.weekly", "attribute": "SAV", "cadence": "weekly", "difficulty": "hard", "title": "Terminer un module de cours ou un chapitre d'étude" },
+        { "id": "student.sav.monthly", "attribute": "SAV", "cadence": "monthly", "difficulty": "epic", "title": "Lire un livre en entier et en faire une synthèse" },
+        { "id": "student.str.daily", "attribute": "STR", "cadence": "daily", "difficulty": "medium", "title": "Définir ses 3 priorités d'étude du jour" },
+        { "id": "student.str.weekly", "attribute": "STR", "cadence": "weekly", "difficulty": "hard", "title": "Faire une revue hebdomadaire de ses révisions" },
+        { "id": "student.str.monthly", "attribute": "STR", "cadence": "monthly", "difficulty": "epic", "title": "Élaborer le plan d'apprentissage du mois suivant" },
+        { "id": "student.ser.daily", "attribute": "SER", "cadence": "daily", "difficulty": "easy", "serFocus": "inner_balance", "title": "Méditer 5 minutes pour clarifier son esprit" },
+        { "id": "student.ser.weekly", "attribute": "SER", "cadence": "weekly", "difficulty": "hard", "serFocus": "inner_balance", "title": "Consacrer une heure à une activité créative sans objectif" },
+        { "id": "student.ser.monthly", "attribute": "SER", "cadence": "monthly", "difficulty": "epic", "serFocus": "inner_balance", "title": "Faire une journée complète de déconnexion numérique" }
+      ]
+    },
+    {
+      "id": "entrepreneur",
+      "name": "Entrepreneur",
+      "orientation": "Finance, carrière, projets, ambition et création de valeur",
+      "nativeSphere": "DIS",
+      "badgeAffinity": { "PHY": 0.4, "INT": 0.6, "DIS": 1.0, "SOC": 0.6, "MEN": 0.4 },
+      "weights": { "VIG": 0.15, "NUT": 0.10, "REC": 0.10, "SAV": 0.15, "STR": 0.35, "SER": 0.15 },
+      "quests": [
+        { "id": "entrepreneur.vig.daily", "attribute": "VIG", "cadence": "daily", "difficulty": "easy", "title": "Faire 15 minutes de renforcement musculaire" },
+        { "id": "entrepreneur.vig.weekly", "attribute": "VIG", "cadence": "weekly", "difficulty": "hard", "title": "Réaliser 3 séances d'entraînement planifiées" },
+        { "id": "entrepreneur.vig.monthly", "attribute": "VIG", "cadence": "monthly", "difficulty": "epic", "title": "Suivre son programme sportif pendant 4 semaines" },
+        { "id": "entrepreneur.nut.daily", "attribute": "NUT", "cadence": "daily", "difficulty": "easy", "title": "Prendre son petit-déjeuner à heure fixe" },
+        { "id": "entrepreneur.nut.weekly", "attribute": "NUT", "cadence": "weekly", "difficulty": "hard", "title": "Préparer ses repas de la semaine à l'avance" },
+        { "id": "entrepreneur.nut.monthly", "attribute": "NUT", "cadence": "monthly", "difficulty": "epic", "title": "Cuisiner maison 20 repas dans le mois" },
+        { "id": "entrepreneur.rec.daily", "attribute": "REC", "cadence": "daily", "difficulty": "easy", "title": "Se coucher à l'heure prévue" },
+        { "id": "entrepreneur.rec.weekly", "attribute": "REC", "cadence": "weekly", "difficulty": "hard", "title": "Bloquer une demi-journée de repos dans son agenda" },
+        { "id": "entrepreneur.rec.monthly", "attribute": "REC", "cadence": "monthly", "difficulty": "epic", "title": "Suivre une routine du soir 20 soirs dans le mois" },
+        { "id": "entrepreneur.sav.daily", "attribute": "SAV", "cadence": "daily", "difficulty": "easy", "title": "Consacrer 15 minutes à une compétence métier ou financière" },
+        { "id": "entrepreneur.sav.weekly", "attribute": "SAV", "cadence": "weekly", "difficulty": "hard", "title": "Analyser un cas d'entreprise ou une leçon de formation" },
+        { "id": "entrepreneur.sav.monthly", "attribute": "SAV", "cadence": "monthly", "difficulty": "epic", "title": "Finaliser un projet d'apprentissage concret" },
+        { "id": "entrepreneur.str.daily", "attribute": "STR", "cadence": "daily", "difficulty": "medium", "title": "Commencer la journée par la tâche à plus forte valeur" },
+        { "id": "entrepreneur.str.weekly", "attribute": "STR", "cadence": "weekly", "difficulty": "hard", "title": "Faire le point sur ses projets et son budget de la semaine" },
+        { "id": "entrepreneur.str.monthly", "attribute": "STR", "cadence": "monthly", "difficulty": "epic", "title": "Mener à terme un jalon majeur d'un projet" },
+        { "id": "entrepreneur.ser.daily", "attribute": "SER", "cadence": "daily", "difficulty": "easy", "serFocus": "inner_balance", "title": "Faire 5 minutes de respiration guidée" },
+        { "id": "entrepreneur.ser.weekly", "attribute": "SER", "cadence": "weekly", "difficulty": "hard", "serFocus": "inner_balance", "title": "Faire une marche consciente de 30 minutes sans téléphone" },
+        { "id": "entrepreneur.ser.monthly", "attribute": "SER", "cadence": "monthly", "difficulty": "epic", "serFocus": "inner_balance", "title": "Faire le bilan du mois et célébrer ses avancées" }
+      ]
+    },
+    {
+      "id": "federator",
+      "name": "Fédérateur",
+      "orientation": "Relations, communication, leadership et capacité à rassembler",
+      "nativeSphere": "SOC",
+      "badgeAffinity": { "PHY": 0.4, "INT": 0.4, "DIS": 0.6, "SOC": 1.0, "MEN": 0.6 },
+      "weights": { "VIG": 0.15, "NUT": 0.10, "REC": 0.10, "SAV": 0.20, "STR": 0.20, "SER": 0.25 },
+      "quests": [
+        { "id": "federator.vig.daily", "attribute": "VIG", "cadence": "daily", "difficulty": "easy", "title": "Marcher 20 minutes en plein air" },
+        { "id": "federator.vig.weekly", "attribute": "VIG", "cadence": "weekly", "difficulty": "hard", "title": "Pratiquer une activité physique en groupe ou à deux" },
+        { "id": "federator.vig.monthly", "attribute": "VIG", "cadence": "monthly", "difficulty": "epic", "title": "Organiser une sortie sportive ou une randonnée collective" },
+        { "id": "federator.nut.daily", "attribute": "NUT", "cadence": "daily", "difficulty": "easy", "title": "Ajouter des fruits ou des légumes à chaque repas" },
+        { "id": "federator.nut.weekly", "attribute": "NUT", "cadence": "weekly", "difficulty": "hard", "title": "Cuisiner un repas maison convivial à partager" },
+        { "id": "federator.nut.monthly", "attribute": "NUT", "cadence": "monthly", "difficulty": "epic", "title": "Organiser un dîner maison avec des proches ou des collègues" },
+        { "id": "federator.rec.daily", "attribute": "REC", "cadence": "daily", "difficulty": "easy", "title": "S'accorder 15 minutes au calme pour recharger son énergie" },
+        { "id": "federator.rec.weekly", "attribute": "REC", "cadence": "weekly", "difficulty": "hard", "title": "Préserver une soirée repos sans sollicitations" },
+        { "id": "federator.rec.monthly", "attribute": "REC", "cadence": "monthly", "difficulty": "epic", "title": "Planifier un week-end de vraie récupération" },
+        { "id": "federator.sav.daily", "attribute": "SAV", "cadence": "daily", "difficulty": "easy", "title": "Lire ou écouter 10 minutes sur la communication ou le leadership" },
+        { "id": "federator.sav.weekly", "attribute": "SAV", "cadence": "weekly", "difficulty": "hard", "title": "Échanger avec une personne inspirante et noter un enseignement" },
+        { "id": "federator.sav.monthly", "attribute": "SAV", "cadence": "monthly", "difficulty": "epic", "title": "Animer un atelier, une présentation ou un partage de connaissances" },
+        { "id": "federator.str.daily", "attribute": "STR", "cadence": "daily", "difficulty": "easy", "title": "Prendre des nouvelles d'un proche ou d'un partenaire" },
+        { "id": "federator.str.weekly", "attribute": "STR", "cadence": "weekly", "difficulty": "hard", "title": "Coordonner un moment d'équipe ou une rencontre" },
+        { "id": "federator.str.monthly", "attribute": "STR", "cadence": "monthly", "difficulty": "epic", "title": "Rassembler un groupe autour d'un projet ou d'un événement commun" },
+        { "id": "federator.ser.daily", "attribute": "SER", "cadence": "daily", "difficulty": "medium", "serFocus": "relational", "title": "Pratiquer 10 minutes d'écoute active lors d'une conversation" },
+        { "id": "federator.ser.weekly", "attribute": "SER", "cadence": "weekly", "difficulty": "hard", "serFocus": "relational", "title": "Passer un moment de qualité sans écran avec un proche" },
+        { "id": "federator.ser.monthly", "attribute": "SER", "cadence": "monthly", "difficulty": "epic", "serFocus": "relational", "title": "Exprimer une reconnaissance sincère à 4 personnes de son entourage" }
+      ]
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "orientation": "Maîtrise de soi, spiritualité et équilibre personnel",
+      "nativeSphere": "MEN",
+      "badgeAffinity": { "PHY": 0.6, "INT": 0.4, "DIS": 0.4, "SOC": 0.6, "MEN": 1.0 },
+      "weights": { "VIG": 0.10, "NUT": 0.10, "REC": 0.25, "SAV": 0.10, "STR": 0.10, "SER": 0.35 },
+      "quests": [
+        { "id": "sage.vig.daily", "attribute": "VIG", "cadence": "daily", "difficulty": "easy", "title": "Faire 10 minutes de yoga ou de mobilité" },
+        { "id": "sage.vig.weekly", "attribute": "VIG", "cadence": "weekly", "difficulty": "hard", "title": "Faire une longue marche en pleine nature" },
+        { "id": "sage.vig.monthly", "attribute": "VIG", "cadence": "monthly", "difficulty": "epic", "title": "Suivre un cours de yoga, de tai-chi ou de qi gong" },
+        { "id": "sage.nut.daily", "attribute": "NUT", "cadence": "daily", "difficulty": "easy", "title": "Prendre un repas en pleine conscience, sans écran" },
+        { "id": "sage.nut.weekly", "attribute": "NUT", "cadence": "weekly", "difficulty": "hard", "title": "Cuisiner un plat maison en prenant son temps" },
+        { "id": "sage.nut.monthly", "attribute": "NUT", "cadence": "monthly", "difficulty": "epic", "title": "Cuisiner 4 fois des produits locaux achetés au marché" },
+        { "id": "sage.rec.daily", "attribute": "REC", "cadence": "daily", "difficulty": "medium", "title": "Couper les écrans 30 minutes avant de dormir" },
+        { "id": "sage.rec.weekly", "attribute": "REC", "cadence": "weekly", "difficulty": "hard", "title": "S'offrir un moment de détente : bain, sieste ou lecture" },
+        { "id": "sage.rec.monthly", "attribute": "REC", "cadence": "monthly", "difficulty": "epic", "title": "Suivre une routine de sommeil apaisante 20 nuits" },
+        { "id": "sage.sav.daily", "attribute": "SAV", "cadence": "daily", "difficulty": "easy", "title": "Lire 10 minutes un texte philosophique ou inspirant" },
+        { "id": "sage.sav.weekly", "attribute": "SAV", "cadence": "weekly", "difficulty": "hard", "title": "Approfondir une notion de sagesse ou de psychologie positive" },
+        { "id": "sage.sav.monthly", "attribute": "SAV", "cadence": "monthly", "difficulty": "epic", "title": "Lire un livre sur la philosophie ou l'équilibre intérieur" },
+        { "id": "sage.str.daily", "attribute": "STR", "cadence": "daily", "difficulty": "easy", "title": "Désencombrer un petit espace pendant 5 minutes" },
+        { "id": "sage.str.weekly", "attribute": "STR", "cadence": "weekly", "difficulty": "hard", "title": "Organiser sa semaine en y réservant des temps calmes" },
+        { "id": "sage.str.monthly", "attribute": "STR", "cadence": "monthly", "difficulty": "epic", "title": "Désencombrer une pièce entière" },
+        { "id": "sage.ser.daily", "attribute": "SER", "cadence": "daily", "difficulty": "medium", "serFocus": "inner_balance", "title": "Méditer 10 minutes" },
+        { "id": "sage.ser.weekly", "attribute": "SER", "cadence": "weekly", "difficulty": "hard", "serFocus": "inner_balance", "title": "Pratiquer 3 séances de cohérence cardiaque" },
+        { "id": "sage.ser.monthly", "attribute": "SER", "cadence": "monthly", "difficulty": "epic", "serFocus": "inner_balance", "title": "S'offrir une demi-journée de retraite en silence" }
+      ]
+    }
+  ],
+  "personalityQuiz": [
+    {
+      "id": "quiz.q1",
+      "prompt": "Quand tu démarres une journée idéale, qu'est-ce qui te met le plus en énergie ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Une séance de sport ou de mouvement pour réveiller le corps" },
+        { "archetype": "student", "label": "Un moment calme pour lire, apprendre ou approfondir un sujet" },
+        { "archetype": "entrepreneur", "label": "Attaquer directement ma priorité stratégique du jour" },
+        { "archetype": "federator", "label": "Échanger avec mon entourage ou lancer une dynamique d'équipe" },
+        { "archetype": "sage", "label": "Quelques minutes de silence, de respiration ou de méditation" }
+      ]
+    },
+    {
+      "id": "quiz.q2",
+      "prompt": "Face à un défi ambitieux, quel est ton premier réflexe ?",
+      "choices": [
+        { "archetype": "athlete", "label": "M'entraîner régulièrement pour repousser mes limites" },
+        { "archetype": "student", "label": "Me documenter en profondeur pour bien comprendre le sujet" },
+        { "archetype": "entrepreneur", "label": "Construire un plan d'action chiffré et passer à l'exécution" },
+        { "archetype": "federator", "label": "Réunir les bonnes personnes et fédérer les énergies" },
+        { "archetype": "sage", "label": "Prendre du recul pour agir avec calme et lucidité" }
+      ]
+    },
+    {
+      "id": "quiz.q3",
+      "prompt": "Quel type de progrès te rend le plus fier sur un mois ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Sentir mon corps plus fort, plus endurant et plus vif" },
+        { "archetype": "student", "label": "Avoir assimilé une nouvelle compétence ou terminé un ouvrage exigeant" },
+        { "archetype": "entrepreneur", "label": "Avoir concrétisé un projet ou créé une vraie valeur mesurable" },
+        { "archetype": "federator", "label": "Avoir renforcé mes liens ou aidé un groupe à avancer ensemble" },
+        { "archetype": "sage", "label": "Avoir préservé ma paix intérieure et mon équilibre" }
+      ]
+    },
+    {
+      "id": "quiz.q4",
+      "prompt": "Si tu disposes de deux heures libres imprévues, vers quoi te tournes-tu naturellement ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Courir, m'entraîner ou pratiquer une activité physique" },
+        { "archetype": "student", "label": "Suivre un cours, lire ou explorer une nouvelle idée" },
+        { "archetype": "entrepreneur", "label": "Avancer sur un projet personnel, mes finances ou ma carrière" },
+        { "archetype": "federator", "label": "Retrouver des proches, appeler un ami ou organiser une sortie" },
+        { "archetype": "sage", "label": "Marcher au calme, méditer ou profiter d'un moment hors du bruit" }
+      ]
+    },
+    {
+      "id": "quiz.q5",
+      "prompt": "Dans un groupe ou une équipe, quel rôle adoptes-tu le plus spontanément ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Celui qui donne le rythme par l'exemple et l'engagement physique" },
+        { "archetype": "student", "label": "Celui qui analyse, clarifie et apporte des connaissances fiables" },
+        { "archetype": "entrepreneur", "label": "Celui qui structure la feuille de route et vise les résultats" },
+        { "archetype": "federator", "label": "Celui qui écoute, relie les personnes et maintient la cohésion" },
+        { "archetype": "sage", "label": "Celui qui apaise les tensions et garde le cap avec sérénité" }
+      ]
+    },
+    {
+      "id": "quiz.q6",
+      "prompt": "Quelle habitude quotidienne aimerais-tu ancrer en priorité cette année ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Bouger chaque jour et prendre soin de ma vitalité" },
+        { "archetype": "student", "label": "Consacrer un créneau fixe à la lecture et à l'apprentissage" },
+        { "archetype": "entrepreneur", "label": "Exécuter mes priorités clés avec discipline et constance" },
+        { "archetype": "federator", "label": "Cultiver des relations authentiques et une écoute attentive" },
+        { "archetype": "sage", "label": "Installer un rituel quotidien de recentrage et de calme" }
+      ]
+    },
+    {
+      "id": "quiz.q7",
+      "prompt": "Qu'est-ce qui te motive le plus à rester constant semaine après semaine ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Mesurer ma forme, ma récupération et mes performances" },
+        { "archetype": "student", "label": "Voir ma compréhension et ma culture s'élargir" },
+        { "archetype": "entrepreneur", "label": "Voir mes projets grandir et mes objectifs se matérialiser" },
+        { "archetype": "federator", "label": "Partager l'aventure et inspirer les autres autour de moi" },
+        { "archetype": "sage", "label": "Vivre en cohérence avec mes valeurs et mon rythme" }
+      ]
+    },
+    {
+      "id": "quiz.q8",
+      "prompt": "Quelle phrase résonne le plus avec ta vision de la réussite ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Un corps en pleine santé est le socle de toute ambition" },
+        { "archetype": "student", "label": "Apprendre toute sa vie est la plus belle liberté" },
+        { "archetype": "entrepreneur", "label": "La discipline transforme les idées en réalisations durables" },
+        { "archetype": "federator", "label": "On va toujours plus loin quand on avance ensemble" },
+        { "archetype": "sage", "label": "La vraie force commence par la maîtrise de soi" }
+      ]
+    },
+    {
+      "id": "quiz.q9",
+      "prompt": "Comment préfères-tu recharger tes batteries après une période intense ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Par une récupération active, du sommeil et du mouvement doux" },
+        { "archetype": "student", "label": "En me plongeant dans un sujet passionnant par pure curiosité" },
+        { "archetype": "entrepreneur", "label": "En faisant le point sur mes avancées pour repartir sur de bonnes bases" },
+        { "archetype": "federator", "label": "En partageant un bon moment avec des personnes qui comptent" },
+        { "archetype": "sage", "label": "En coupant les sollicitations pour retrouver le silence et la nature" }
+      ]
+    },
+    {
+      "id": "quiz.q10",
+      "prompt": "Dans un an, quel portrait de toi aimerais-tu voir reflété par ton avatar ?",
+      "choices": [
+        { "archetype": "athlete", "label": "Quelqu'un d'énergique, endurant et maître de sa condition physique" },
+        { "archetype": "student", "label": "Quelqu'un de curieux, cultivé et en progression intellectuelle continue" },
+        { "archetype": "entrepreneur", "label": "Quelqu'un d'ambitieux, organisé et créateur de projets solides" },
+        { "archetype": "federator", "label": "Quelqu'un de chaleureux, influent et capable de rassembler" },
+        { "archetype": "sage", "label": "Quelqu'un d'aligné, serein et pleinement maître de lui-même" }
+      ]
+    }
+  ]
+}

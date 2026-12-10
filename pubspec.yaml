@@ -1,0 +1,60 @@
+name: myjourney
+description: "MyJourney — application 100 % offline-first."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  drift: ^2.26.1
+  drift_flutter: ^0.2.4
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^19.0.0
+  material_ui: ^1.1.0
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  sqlite3: ^2.7.5
+  timezone: ^0.10.0
+  web: ^1.1.0
+
+dev_dependencies:
+  build_runner: ^2.4.15
+  drift_dev: ^2.26.1
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/config/rules.json
+    - assets/config/archetypes.json
+    - assets/config/badges.json
+
+  # Fonts are bundled (offline-first): no runtime download.
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+    - family: Rajdhani
+      fonts:
+        - asset: assets/fonts/Rajdhani-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Rajdhani-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Rajdhani-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Rajdhani-Bold.ttf
+          weight: 700
