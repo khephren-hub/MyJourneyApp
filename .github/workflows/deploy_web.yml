@@ -34,10 +34,14 @@ jobs:
       - name: Compiler la PWA pour GitHub Pages
         run: flutter build web --release --base-href "/MyJourneyApp/"
 
-      - name: Préparer l'artefact Pages
-        uses: actions/upload-pages-artifact@v4
+      - name: Archiver build/web pour GitHub Pages
+        run: tar -cvf artifact.tar -C build/web .
+
+      - name: Téléverser l'artefact github-pages (v4)
+        uses: actions/upload-artifact@v4
         with:
-          path: build/web
+          name: github-pages
+          path: artifact.tar
 
       - name: Publier sur GitHub Pages
         id: deployment
